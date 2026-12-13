@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-221941546943.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-6aa7490c-6568-40dd-af9-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-11d36b",
+    "chat_replies": 3,
+    "instance": "832da2d9",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": "\nHad with tale, the again,-disom the voices my laught\nThat all of execution ruth",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "cf0732f4",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
